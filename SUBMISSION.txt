@@ -1,0 +1,3 @@
+Twiggy Genie turns English and Hinglish food requests into a live cart, checks dietary restrictions and asks before ordering.
+A Cloudflare Worker runs a local intent classifier, eight typed MCP tools and per-user SQLite storage with streaming order updates.
+Next I’d improve understanding of complex requests and add verified ingredient data and address-based routing.

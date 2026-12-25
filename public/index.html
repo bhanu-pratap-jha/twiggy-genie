@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Twiggy · Genie</title>
+    <link rel="icon" href="/genie.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><svg width="34" height="38" viewBox="0 0 36 40" fill="none">
+          <path
+            d="M18 0C7 0 0 7 0 17Q0 28 18 40Q36 27 36 17C36 7 29 0 18 0"
+            fill="#ff5825"
+          />
+          <path
+            d="M9 11h18M18 11v13q0 5 5 2"
+            stroke="white"
+            stroke-width="4.5"
+            stroke-linecap="round"
+          /></svg
+        >twiggy</strong
+      ><button id="city" data-icon="map-pin">Bengaluru</button
+      ><span class="grow"></span
+      ><button id="past" data-icon="history">Orders</button
+      ><button id="account" data-icon="user-round">Sign in</button
+      ><button id="mobile" data-icon="shopping-bag">0</button>
+    </header>
+    <main>
+      <section>
+        <nav>
+          <b data-icon="sparkles">Genie</b><span class="grow"></span
+          ><button
+            id="sound"
+            aria-label="Toggle spoken replies"
+            title="Toggle spoken replies"
+          ></button
+          ><button id="reset" data-icon="plus">New chat</button>
+        </nav>
+        <div id="scroll">
+          <div id="welcome">
+            <img src="genie.svg" width="178" alt="" />
+            <h1>What are you <em>craving?</em></h1>
+            <p>Tell me your taste, budget or mood. I’ll find your next meal.</p>
+            <div id="suggestions"></div>
+          </div>
+          <div id="thread" aria-live="polite"></div>
+        </div>
+        <footer>
+          <form id="composer">
+            <input
+              id="prompt"
+              required
+              maxlength="600"
+              autocomplete="off"
+              placeholder="Ask Genie for anything delicious…"
+              aria-label="Message Genie"
+            /><button
+              type="button"
+              id="mic"
+              data-icon="mic"
+              aria-label="Dictate"
+            ></button
+            ><button id="send" data-icon="arrow-up" aria-label="Send"></button>
+          </form>
+          <small data-icon="shield-check"
+            >You’ll always confirm before an order is placed.</small
+          >
+        </footer>
+      </section>
+      <aside>
+        <nav>
+          <b data-icon="shopping-bag">Your cart</b
+          ><span id="count">0 items</span><span class="grow"></span
+          ><button id="closeCart" data-icon="x" aria-label="Close"></button>
+        </nav>
+        <div id="cart"></div>
+        <div id="prefs"></div>
+      </aside>
+    </main>
+    <dialog>
+      <nav>
+        <b id="title"></b><span class="grow"></span
+        ><button id="close" aria-label="Close" data-icon="x"></button>
+      </nav>
+      <div id="panel"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

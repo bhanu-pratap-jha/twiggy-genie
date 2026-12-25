@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+seed.zip
+*.log
+dist/
+test-results/
+*.local.*
+twiggy_genie_v1/*.csv
